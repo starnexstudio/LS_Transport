@@ -8,7 +8,7 @@ export const business = {
     country: "Deutschland",
   },
   taxReference: "DE83125094627",
-  email: "Info@entruempelung-demontage.de",
+  email: "Info@ls-entruempelung-demontage.de",
   // Set confirmed international numbers to enable direct contact links.
   phone: "+49 170 2919567",
   whatsapp: "+49 170 2919567",
